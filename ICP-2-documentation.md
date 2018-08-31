@@ -61,7 +61,9 @@ It displays weather condition for next five hours.
 ![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(13).png?raw=true)
 
 
-Reference
+**Reference**
+
+***
 
 [AngularJS](https://www.tutorialspoint.com/angularjs/angularjs_overview.htm)
 
