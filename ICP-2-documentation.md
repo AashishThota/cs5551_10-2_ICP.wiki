@@ -1,14 +1,17 @@
-Team Details:
+**Team Details:**
 
-Name             :Aashish Thota
-Class Id         :51
-Partner Class Id: 58 
+**Name**             :Aashish Thota
+**Class Id**         :51
+**Partner Class Id** :58 
 
-Objective:
+**Objective**
+
+***
 
 The Aim of this Tutorial was to develop a single Web page to display the weather conditions for next 5 hours from the time of request where user gives state and city details.
 
-Approach
+
+**Approach**
 
 ***
 
@@ -24,28 +27,46 @@ Technologies and Frameworks used: AngularJS(JavaScript Framework), HTML, CSS
 5. The result retrieved will be in .json format. We read the values from there.
 6. After reading the values from the the Api we show them in the next div after the input fields.
 7. I used table format to display the weather conditions. As we need to display only 5 hours details i used ng-repeat (AngularJS functionality) to iterate.
- 
-Input
 
-Parameters:                     
+ 
+**Input**
+
+***
+
+**Parameters**:                     
 State Code/State Name -Missouri/MO(example)
+
 City                  -Kansas City(example)            
 
-Source Code
+
+
+**Source Code**
+
+***
 
 ![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(14).png?raw=true)
 
 ![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(15).png?raw=true)
 
-Output
+
+**Output**
+
+***
+
 
 It displays weather condition for next five hours.
 
 ![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(13).png?raw=true)
 
+
 Reference
+
 [AngularJS](https://www.tutorialspoint.com/angularjs/angularjs_overview.htm)
 
 [Bootstrap](https://getbootstrap.com/docs/4.1/getting-started/introduction/)
 
 [Weather API](https://api.wunderground.com)
+
+Partners Reference Wiki:
+
+https://github.com/saiteja1015/CS5551_10-2_ICP/wiki/ICP-2_DOCUMENTATION
