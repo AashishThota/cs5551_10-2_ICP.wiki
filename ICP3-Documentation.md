@@ -70,3 +70,4 @@ Food item ex:-chicken
 [API](https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=7d52b5fd-a33b-48ef-aa9c-2c813eed0085&password=qQx6vUxrAqNq)
 
 **Partners Reference Link**:
+https://github.com/saiteja1015/CS5551_10-2_ICP/wiki/ICP-3_DOCUMENTATION
