@@ -1,9 +1,11 @@
 **Team Details**
 
 **Class ID**  :51
+
 **Name** : Aashish Thota
 
 **Class ID ** :58
+
 **Name** : Venkata Sai Teja
 
 **Objective**
@@ -18,9 +20,18 @@ The Aim of this tutorial is to develop a Android Application to prompt user for 
 We used Android Studio to develop android application.
 1. Firstly we created a login design page in activity_main.xml page. The Main activity is our first page to launch when we run the application. Here we inserted two input fields for username and password,this can be done by drag and drop method. In the same way add button as well.
 
+![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(25).png?raw=true)
+
+
+
 2. Now add functionality to the button . We can bind the button to the Onclick function. when the button is clicked the crendentials function gets executed and then it exaluates the if loop .If the username and password are true then the control is directed to translate activity. Else the fields are empted and the same login page gets displayed.
 
+![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(26).png?raw=true)
+
+
 3. After translate acitivity gets displayed the user types in a word which he wants to get translated. Then clicks on translate button. When it gets clicked then the spinner is assigned to spinner object then the values stored in list are passed to ArrayAdapter Class. This class displays the Strings in the view that is in the Spinner. When the user Selects the language from list it is assigned to the variable "Selected" then from the Hash Map get the value for the key selected. The value is nothing but the language code.
+
+![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(27).png?raw=true)
 
 4. The code and the typed in text is then passed to the api link. And the api is read using the OkHttpClient. The OkHttpClient creates the request queue and handles all the requests. The response is in JSON Format. The Json File is then parsed using JSONObject and JSONArray classes. 
 
@@ -39,6 +50,15 @@ Destination Language
 **OUTPUT:**
 
 ***
+![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(28).png?raw=true)
+
+![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(29).png?raw=true)
+
+![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(30).png?raw=true)
+
+![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(31).png?raw=true)
+
+![](https://github.com/AashishThota/cs5551_10-2_ICP/blob/master/photos/Screenshot%20(32).png?raw=true)
 
 **Source Code:**
 
