@@ -60,3 +60,52 @@ Destination Language
         result1=(TextView)findViewById(R.id.result);
     }`
 
+`public void translate(View v) {
+        EditText Word = (EditText) findViewById(R.id.word);
+        value = Word.getText().toString();
+        String url = "https://translate.yandex.net/api/v1.5/tr.json/translate?" +
+                "key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e." +
+                "c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=" + value + "&" +
+                "lang=en-" + destinationLang + "&[format=plain]&[options=1]&[callback=set]";
+        OkHttpClient client = new OkHttpClient();
+        Request request = new Request.Builder().url(url).build();
+        client.newCall(request).enqueue(new Callback() {
+            @Override
+            public void onFailure(Call call, IOException e) {
+                System.out.println(e.getMessage());
+            }
+
+            @Override
+            public void onResponse(Call call, Response response) throws IOException {
+                String answer = response.body().string();
+                try {
+                    JSONObject reader = new JSONObject(answer);
+                    JSONArray text = reader.getJSONArray("text");
+
+                        x=text.get(0).toString();
+                        Log.d("okHttp", reader.toString());
+
+                    runOnUiThread(new Runnable() {
+                        @Override
+                        public void run() {
+                            Log.d("xvalue",x);
+                            result1.setText(x);
+                        }
+                    });
+
+                } catch (JSONException e1) {
+                    e1.printStackTrace();
+                }
+
+            }
+        });
+
+    }
+}`
+
+**References:**
+
+***
+ [Android](https://www.tutorialspoint.com/android/)
+
+**Partners Reference Link:**
