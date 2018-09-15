@@ -159,5 +159,4 @@ Android appilaction does not have a main function but to have a main activity . 
 
 **Difference Between  implicit and explicit Intends**
 
-***
 Explicit Intends are used when we know which activity class to run in our own app but where as implicit intent we specify general action which can be handled by another app component also.
