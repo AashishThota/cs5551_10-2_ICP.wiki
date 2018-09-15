@@ -135,7 +135,13 @@ Destination Language
 
 **Partners Reference Link:**
 
+[partner link](https://github.com/saiteja1015/CS5551_10-2_ICP/wiki/ICP-4_DOCUMENTATION)
+https://github.com/saiteja1015/CS5551_10-2_ICP/wiki/ICP-4_DOCUMENTATION
+
+
 **Additional Questions:**
+
+***
 
 **Difference Between Relative ,Linear, Constrained and Framework:**
 
@@ -149,4 +155,9 @@ In Framework Layout we have option to position objects one over the other i.e we
 
 **Do Android App have Main Method** 
 
-Android appilaction does not have a main function but to have a main activity . We describe a activity as main activity in the manifest.xml file
+Android appilaction does not have a main function but to have a main activity . We describe a activity as main activity in the manifest.xml file. With out Specifying the main activity in manifest file the application does not know which activity to launch first.
+
+**Difference Between  implicit and explicit Intends**
+
+***
+Explicit Intends are used when we know which activity class to run in our own app but where as implicit intent we specify general action which can be handled by another app component also.
