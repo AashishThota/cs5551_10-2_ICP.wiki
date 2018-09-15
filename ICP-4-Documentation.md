@@ -4,7 +4,7 @@
 
 **Name** : Aashish Thota
 
-**Class ID ** :58
+**Class ID:**58
 
 **Name** : Venkata Sai Teja
 
