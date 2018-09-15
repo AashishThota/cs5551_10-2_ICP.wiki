@@ -63,6 +63,10 @@ Destination Language
 **Source Code:**
 
 ***
+
+**LINK**: [Code Link](https://github.com/AashishThota/cs5551_10-2_ICP/tree/master/Icp)
+
+
 `protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_translate);
@@ -123,9 +127,26 @@ Destination Language
     }
 }`
 
+
 **References:**
 
 ***
  [Android](https://www.tutorialspoint.com/android/)
 
 **Partners Reference Link:**
+
+**Additional Questions:**
+
+**Difference Between Relative ,Linear, Constrained and Framework:**
+
+In Linear Layout we have two sub types vertical linear and horizontal linear. In vertical part a objects are position in horizontal way i.e side by side. In horizontal part the objects are positioned in vertical way i.e one below the other.
+
+In constrained Layout we give Constrains to the object i.e we specify the distace between objects and the screen frame.
+
+In relative Layout we position the object beside other object. we set the position of the object relative to other object.
+
+In Framework Layout we have option to position objects one over the other i.e we can make them overlap.
+
+**Do Android App have Main Method** 
+
+Android appilaction does not have a main function but to have a main activity . We describe a activity as main activity in the manifest.xml file
